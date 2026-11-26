@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CodeQuest – Level Up Your Coding Skills</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=JetBrains+Mono&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="landing">
+<nav id="nav">
+  <a class="logo" href="#" onclick="go('home');return false">&lt;/&gt; Code<b>Quest</b></a>
+  <div id="links"></div>
+  <div id="mini"></div>
+</nav>
+<main>
+  <section id="v-home">
+    <div class="hero">
+      <div>
+        <div class="logo big">&lt;/&gt; Code<b>Quest</b></div>
+        <h1>Level Up Your Coding Skills.</h1>
+        <p class="mut">Learn C++, Python, JavaScript, Java, React and DSA through game-based coding challenges. Choose Easy, Medium or Hard, earn XP and keep your daily streak alive.</p>
+        <div class="row">
+          <button class="btn" onclick="start()">▶ Start Playing</button>
+          <button class="btn ghost" onclick="start('quiz')">Explore Challenges</button>
+        </div>
+      </div>
+      <pre class="code hero-code"><i class=k>def</i> level_up(xp):
+    <i class=k>if</i> xp &gt;= <i class=n>100</i>:
+        <i class=k>print</i>(<i class=s>"Level 2 unlocked!"</i>)
+    <i class=k>return</i> xp + <i class=n>15</i>
+
+level_up(<i class=n>90</i>)  <span class=c># What prints?</span></pre>
+    </div>
+    <div class="grid3">
+      <div class="card"><h3>🧠 Quiz Arena</h3><p class="mut">Timed multiple-choice questions with instant explanations.</p></div>
+      <div class="card"><h3>💻 Output Challenges</h3><p class="mut">Read the snippet. Predict what it prints.</p></div>
+      <div class="card"><h3>🐞 Debugging</h3><p class="mut">Spot the single bug hiding in each program.</p></div>
+    </div>
+    <div class="card preview">
+      <div><b>Level 3</b> · 250 XP<div class="prog"><div style="width:62%"></div></div></div>
+      <div class="badges-row"><span>🎯 First Steps</span><span>🧠 Quiz Master</span><span>🕵️ Debug Detective</span></div>
+    </div>
+    <footer>
+      <b>CodeQuest</b> · Prompt Engineering Project ·
+      <a href="#" onclick="start('dash');return false">Dashboard</a>
+      <a href="#" onclick="start('ach');return false">Achievements</a>
+      <a href="#" onclick="start('lb');return false">Leaderboard</a>
+    </footer>
+  </section>
+  <section id="v-dash" hidden></section>
+  <section id="v-quiz" hidden></section>
+  <section id="v-output" hidden></section>
+  <section id="v-debug" hidden></section>
+  <section id="v-ach" hidden></section>
+  <section id="v-lb" hidden></section>
+  <section id="v-prof" hidden></section>
+</main>
+<div id="modal"></div>
+<div id="toasts"></div>
+<script src="script.js"></script>
+</body>
+</html>
